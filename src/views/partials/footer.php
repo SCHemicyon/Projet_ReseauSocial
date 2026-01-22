@@ -1,0 +1,1 @@
+<footer><p>copyright 2026 - Stephane Sanchez</p></footer>
